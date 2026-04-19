@@ -1,0 +1,364 @@
+<mxfile host="app.diagrams.net" modified="2025-01-01T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram id="pharmacy-benefit-architecture" name="Solution Architecture">
+    <mxGraphModel dx="1800" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- AWS Cloud Boundary -->
+        <mxCell id="aws-cloud" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;dashPattern=5 5;arcSize=5;fontSize=14;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="40" width="1220" height="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="aws-cloud-label" value="AWS Cloud" style="text;html=1;fontSize=16;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#2D6DB5;" vertex="1" parent="1">
+          <mxGeometry x="880" y="50" width="120" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================ -->
+        <!-- FRONTEND (Purple/Dark) -->
+        <!-- ============================================ -->
+        <mxCell id="frontend-group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;arcSize=5;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="260" height="940" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend-label" value="React Frontend" style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#56517e;" vertex="1" parent="1">
+          <mxGeometry x="100" y="130" width="140" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Multi-Modal Inputs -->
+        <mxCell id="multimodal-inputs" value="Multi-Modal Inputs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="170" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="voice-input" value="🎤 Voice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ead1dc;strokeColor=#a64d79;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="220" width="70" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="image-input" value="📷 Image" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ead1dc;strokeColor=#a64d79;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="135" y="220" width="70" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="text-input" value="⌨️ Text" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ead1dc;strokeColor=#a64d79;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="210" y="220" width="70" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Chat Interface -->
+        <mxCell id="chat-panel" value="Chat Interface&#xa;(SSE Streaming)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="280" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Pipeline Infographic -->
+        <mxCell id="pipeline-view" value="Workflow Pipeline&#xa;Infographic" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="350" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Primitives Sidebar -->
+        <mxCell id="primitives-sidebar" value="AgentCore Primitives&#xa;Sidebar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Dev Panel -->
+        <mxCell id="dev-panel" value="Under the Hood&#xa;Developer Panel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="490" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Multi-Modal Outputs -->
+        <mxCell id="multimodal-outputs" value="Multi-Modal Outputs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="560" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tts-output" value="🔊 TTS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ead1dc;strokeColor=#a64d79;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="610" width="70" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="chart-export" value="📈 Charts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ead1dc;strokeColor=#a64d79;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="135" y="610" width="70" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="qr-output" value="📱 QR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ead1dc;strokeColor=#a64d79;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="210" y="610" width="70" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Rich Cards -->
+        <mxCell id="rich-cards" value="Rich Card Responses&#xa;(Comparison, Cost, Pharmacy, Adherence)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5a6bd;strokeColor=#a64d79;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="670" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================ -->
+        <!-- AGENTCORE PRIMITIVES (Orange/Amber) -->
+        <!-- ============================================ -->
+        <mxCell id="agentcore-group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=5;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="500" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="agentcore-label" value="AgentCore Primitives" style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#b45f06;" vertex="1" parent="1">
+          <mxGeometry x="540" y="110" width="180" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- BedrockAgentCoreApp -->
+        <mxCell id="bedrock-app" value="BedrockAgentCoreApp&#xa;(Entrypoint)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="150" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- AgentCore Runtime -->
+        <mxCell id="agentcore-runtime" value="AgentCore Runtime&#xa;(Hosts Pharmacy_Benefit_Agent)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="230" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Strands Agent SDK -->
+        <mxCell id="strands-sdk" value="Strands Agent SDK&#xa;(Pharmacy_Benefit_Agent)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="230" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- AgentCore Memory -->
+        <mxCell id="agentcore-memory" value="AgentCore Memory" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="320" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="stm" value="STM&#xa;(Session History)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="370" width="100" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ltm" value="LTM&#xa;(Preferences, Summaries,&#xa;Semantic)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="510" y="370" width="110" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- AgentCore Gateway -->
+        <mxCell id="agentcore-gateway" value="AgentCore Gateway (MCP)&#xa;OAuth2 via Cognito" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="450" width="460" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Amazon Bedrock -->
+        <mxCell id="bedrock-model" value="Amazon Bedrock&#xa;Claude 3.5 Sonnet&#xa;(LLM + Multi-Modal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="320" width="220" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Amazon Cognito -->
+        <mxCell id="cognito" value="Amazon Cognito&#xa;(OAuth2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="395" width="120" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================ -->
+        <!-- AWS LAMBDA TOOLS -->
+        <!-- ============================================ -->
+        <mxCell id="lambda-group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=5;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="650" width="780" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda-label" value="AWS Lambda — Pharmacy Tool Functions" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#b45f06;" vertex="1" parent="1">
+          <mxGeometry x="560" y="660" width="320" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tool-formulary" value="formulary_&#xa;lookup" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="395" y="695" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-interaction" value="drug_interaction_&#xa;checker" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="485" y="695" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-copay" value="copay_&#xa;calculator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="575" y="695" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-prior-auth" value="prior_auth_&#xa;checker" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="665" y="695" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-step-therapy" value="step_therapy_&#xa;checker" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="755" y="695" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-specialty" value="specialty_&#xa;pharmacy_router" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="395" y="755" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-mail-order" value="mail_order_&#xa;comparison" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="485" y="755" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-rtbc" value="realtime_&#xa;benefit_check" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="575" y="755" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-network" value="pharmacy_&#xa;network_validator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="665" y="755" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-comparison" value="benefit_&#xa;comparison_engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce5cd;strokeColor=#d6b656;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="755" y="755" width="80" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================ -->
+        <!-- DATA STORES (Green) -->
+        <!-- ============================================ -->
+        <mxCell id="data-group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=5;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="890" width="500" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="data-label" value="Synthetic Data Store (JSON Fixtures)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#2d6b2d;" vertex="1" parent="1">
+          <mxGeometry x="460" y="900" width="300" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="data-members" value="members.json&#xa;(10+ records)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="395" y="935" width="90" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data-medications" value="medications.json&#xa;(30+ records)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="500" y="935" width="90" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data-plans" value="plans.json&#xa;(4+ records)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="605" y="935" width="90" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data-formularies" value="formularies.json" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="710" y="935" width="90" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data-pharmacies" value="pharmacies.json&#xa;(15+ records)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="440" y="1010" width="100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data-interactions" value="interactions.json" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1010" width="100" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================ -->
+        <!-- MONITORING / SECURITY (Gray) -->
+        <!-- ============================================ -->
+        <mxCell id="monitoring-group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;arcSize=5;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="920" y="100" width="620" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="monitoring-label" value="Monitoring &amp; Security" style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="110" width="180" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- CloudWatch -->
+        <mxCell id="cloudwatch" value="Amazon CloudWatch&#xa;Logs · Metrics · Alarms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="160" width="200" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- CloudWatch Application Signals -->
+        <mxCell id="app-signals" value="CloudWatch&#xa;Application Signals&#xa;(Distributed Tracing)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="240" width="200" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- CloudTrail -->
+        <mxCell id="cloudtrail" value="AWS CloudTrail&#xa;(API Audit Trail)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="320" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- IAM -->
+        <mxCell id="iam" value="AWS IAM&#xa;Roles &amp; Policies" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="395" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Kiro Powers -->
+        <mxCell id="kiro-powers-label" value="Kiro Powers" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="150" width="100" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="kiro-agentcore" value="aws-agentcore&#xa;power" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6d0de;strokeColor=#996699;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="180" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="kiro-strands" value="strands&#xa;power" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6d0de;strokeColor=#996699;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="235" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="kiro-observability" value="aws-observability&#xa;power" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6d0de;strokeColor=#996699;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="290" width="120" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- MCP Servers -->
+        <mxCell id="mcp-servers-label" value="AWS MCP Servers" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="350" width="150" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-docs" value="aws-documentation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="380" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-cw" value="cloudwatch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="380" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-signals" value="applicationsignals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="420" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-trail" value="cloudtrail" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="420" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-iam" value="iam" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="460" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-kb" value="bedrock-kb-retrieval&#xa;(Future)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="460" width="90" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================ -->
+        <!-- DATA FLOW ARROWS -->
+        <!-- ============================================ -->
+
+        <!-- User → React Frontend (Multi-Modal) -->
+        <mxCell id="arrow-user-frontend" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#56517e;strokeWidth=2;fontColor=#56517e;fontSize=10;" edge="1" parent="1" source="multimodal-inputs" target="chat-panel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Frontend → BedrockAgentCoreApp (SSE) -->
+        <mxCell id="arrow-fe-app" value="SSE" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;fontColor=#b45f06;fontSize=10;fontStyle=1;" edge="1" parent="1" source="chat-panel" target="bedrock-app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- BedrockAgentCoreApp → AgentCore Runtime -->
+        <mxCell id="arrow-app-runtime" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;" edge="1" parent="1" source="bedrock-app" target="agentcore-runtime">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- BedrockAgentCoreApp → Strands SDK -->
+        <mxCell id="arrow-app-strands" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;" edge="1" parent="1" source="bedrock-app" target="strands-sdk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Strands Agent ↔ AgentCore Memory -->
+        <mxCell id="arrow-agent-memory" value="Read/Write" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;fontColor=#b45f06;fontSize=9;startArrow=classic;endArrow=classic;" edge="1" parent="1" source="strands-sdk" target="agentcore-memory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Strands Agent → Bedrock Model -->
+        <mxCell id="arrow-agent-bedrock" value="LLM Inference" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;fontColor=#b45f06;fontSize=9;" edge="1" parent="1" source="strands-sdk" target="bedrock-model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Image Upload → Bedrock (Multi-Modal) -->
+        <mxCell id="arrow-image-bedrock" value="Multi-Modal&#xa;Analysis" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#a64d79;strokeWidth=2;fontColor=#a64d79;fontSize=9;dashed=1;" edge="1" parent="1" source="image-input" target="bedrock-model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Strands Agent → Gateway (Tool Calls) -->
+        <mxCell id="arrow-agent-gateway" value="Tool Calls" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;fontColor=#b45f06;fontSize=9;" edge="1" parent="1" source="agentcore-runtime" target="agentcore-gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Cognito → Gateway (OAuth2) -->
+        <mxCell id="arrow-cognito-gateway" value="OAuth2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#666666;strokeWidth=1;fontColor=#666666;fontSize=9;dashed=1;" edge="1" parent="1" source="cognito" target="agentcore-gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Gateway → Lambda Tools -->
+        <mxCell id="arrow-gateway-tools" value="MCP Route" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#d6b656;strokeWidth=2;fontColor=#b45f06;fontSize=9;" edge="1" parent="1" source="agentcore-gateway" target="lambda-group">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Lambda Tools → Synthetic Data -->
+        <mxCell id="arrow-tools-data" value="Read Fixtures" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#82b366;strokeWidth=2;fontColor=#2d6b2d;fontSize=9;" edge="1" parent="1" source="lambda-group" target="data-group">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Agent Runtime → CloudWatch (Metrics/Logs) -->
+        <mxCell id="arrow-runtime-cw" value="Metrics / Logs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#666666;strokeWidth=1;fontColor=#666666;fontSize=9;dashed=1;" edge="1" parent="1" source="agentcore-runtime" target="cloudwatch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Agent Runtime → App Signals (Traces) -->
+        <mxCell id="arrow-runtime-signals" value="Traces" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#666666;strokeWidth=1;fontColor=#666666;fontSize=9;dashed=1;" edge="1" parent="1" source="agentcore-runtime" target="app-signals">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Kiro aws-agentcore → Runtime -->
+        <mxCell id="arrow-kiro-runtime" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#996699;strokeWidth=1;dashed=1;" edge="1" parent="1" source="kiro-agentcore" target="agentcore-runtime">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Kiro strands → Strands SDK -->
+        <mxCell id="arrow-kiro-strands" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#996699;strokeWidth=1;dashed=1;" edge="1" parent="1" source="kiro-strands" target="strands-sdk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Kiro observability → CloudWatch -->
+        <mxCell id="arrow-kiro-cw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#996699;strokeWidth=1;dashed=1;" edge="1" parent="1" source="kiro-observability" target="cloudwatch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- SSE Stream Events to Pipeline/Primitives/DevPanel -->
+        <mxCell id="arrow-sse-pipeline" value="Stream Events" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;strokeColor=#56517e;strokeWidth=1;fontColor=#56517e;fontSize=9;dashed=1;" edge="1" parent="1" source="bedrock-app" target="pipeline-view">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="175" />
+              <mxPoint x="350" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

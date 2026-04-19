@@ -1,0 +1,86 @@
+[
+  {
+    "drug_a": "Eliquis",
+    "drug_b": "Xarelto",
+    "severity": "severe",
+    "description": "Concurrent use of two direct oral anticoagulants significantly increases the risk of major bleeding events including gastrointestinal and intracranial hemorrhage.",
+    "recommendation": "Do not use Eliquis and Xarelto together. Choose one anticoagulant based on indication and patient factors."
+  },
+  {
+    "drug_a": "Eliquis",
+    "drug_b": "Meloxicam",
+    "severity": "moderate",
+    "description": "NSAIDs may increase the anticoagulant effect of apixaban and increase the risk of bleeding.",
+    "recommendation": "Use with caution. Monitor for signs of bleeding. Consider acetaminophen as an alternative analgesic."
+  },
+  {
+    "drug_a": "Xarelto",
+    "drug_b": "Meloxicam",
+    "severity": "moderate",
+    "description": "NSAIDs may increase the anticoagulant effect of rivaroxaban and increase the risk of bleeding.",
+    "recommendation": "Use with caution. Monitor for signs of bleeding. Consider acetaminophen as an alternative analgesic."
+  },
+  {
+    "drug_a": "Lisinopril",
+    "drug_b": "Losartan",
+    "severity": "severe",
+    "description": "Concurrent use of an ACE inhibitor and an ARB increases the risk of hyperkalemia, hypotension, and renal impairment without additional cardiovascular benefit.",
+    "recommendation": "Avoid concurrent use. Use either an ACE inhibitor or an ARB, not both."
+  },
+  {
+    "drug_a": "Lisinopril",
+    "drug_b": "Entresto",
+    "severity": "severe",
+    "description": "Concurrent use of an ACE inhibitor with sacubitril/valsartan increases the risk of angioedema. A 36-hour washout period is required when switching.",
+    "recommendation": "Do not use concurrently. Allow at least 36 hours between discontinuing Lisinopril and starting Entresto."
+  },
+  {
+    "drug_a": "Metformin",
+    "drug_b": "Ozempic",
+    "severity": "minor",
+    "description": "GLP-1 receptor agonists may enhance the hypoglycemic effect of metformin. The combination is commonly used but requires monitoring.",
+    "recommendation": "Monitor blood glucose levels. Adjust metformin dose if hypoglycemia occurs. This combination is generally well-tolerated."
+  },
+  {
+    "drug_a": "Sertraline",
+    "drug_b": "Escitalopram",
+    "severity": "severe",
+    "description": "Concurrent use of two SSRIs increases the risk of serotonin syndrome, characterized by agitation, confusion, rapid heart rate, and high blood pressure.",
+    "recommendation": "Do not use two SSRIs concurrently. Choose one SSRI based on patient response and tolerability."
+  },
+  {
+    "drug_a": "Gabapentin",
+    "drug_b": "Lyrica",
+    "severity": "moderate",
+    "description": "Both gabapentin and pregabalin act on similar calcium channels. Concurrent use increases the risk of CNS depression, dizziness, and sedation without additional efficacy.",
+    "recommendation": "Avoid concurrent use. Choose either gabapentin or pregabalin based on indication and patient response."
+  },
+  {
+    "drug_a": "Omeprazole",
+    "drug_b": "Pantoprazole",
+    "severity": "moderate",
+    "description": "Concurrent use of two proton pump inhibitors provides no additional acid suppression and increases the risk of adverse effects including hypomagnesemia and C. difficile infection.",
+    "recommendation": "Use only one PPI at a time. Choose based on formulary preference and patient response."
+  },
+  {
+    "drug_a": "Atorvastatin",
+    "drug_b": "Simvastatin",
+    "severity": "severe",
+    "description": "Concurrent use of two HMG-CoA reductase inhibitors (statins) significantly increases the risk of myopathy and rhabdomyolysis.",
+    "recommendation": "Do not use two statins concurrently. Choose one statin based on LDL-C reduction goals and patient tolerability."
+  },
+  {
+    "drug_a": "Humira",
+    "drug_b": "Enbrel",
+    "severity": "severe",
+    "description": "Concurrent use of two TNF-alpha inhibitors significantly increases the risk of serious infections and immunosuppression without additional therapeutic benefit.",
+    "recommendation": "Do not use two biologic TNF inhibitors concurrently. Choose one based on indication and patient response."
+  },
+  {
+    "drug_a": "Amlodipine",
+    "drug_b": "Simvastatin",
+    "severity": "moderate",
+    "description": "Amlodipine may increase simvastatin levels, raising the risk of myopathy. Simvastatin dose should not exceed 20mg daily when used with amlodipine.",
+    "recommendation": "Limit simvastatin to 20mg daily when co-administered with amlodipine, or consider switching to atorvastatin or rosuvastatin."
+  }
+]

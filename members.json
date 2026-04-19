@@ -1,0 +1,195 @@
+[
+  {
+    "member_id": "MEM-001",
+    "name": "Sarah Chen",
+    "date_of_birth": "1975-03-15",
+    "plan_id": "PLAN-A",
+    "medications": ["Atorvastatin", "Metformin", "Lisinopril"],
+    "medication_history": [
+      {"drug_name": "Atorvastatin", "start_date": "2023-01-10", "status": "active"},
+      {"drug_name": "Metformin", "start_date": "2022-06-01", "status": "active"},
+      {"drug_name": "Lisinopril", "start_date": "2023-08-15", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-003",
+      "mail_order_enrolled": true,
+      "prefers_90_day": true
+    },
+    "location": {"lat": 40.7128, "lon": -74.006, "zip_code": "10001"},
+    "fhir_patient_id": "patient-001"
+  },
+  {
+    "member_id": "MEM-002",
+    "name": "Robert Johnson",
+    "date_of_birth": "1962-08-22",
+    "plan_id": "PLAN-B",
+    "medications": ["Amlodipine", "Eliquis", "Losartan"],
+    "medication_history": [
+      {"drug_name": "Amlodipine", "start_date": "2021-09-15", "status": "active"},
+      {"drug_name": "Eliquis", "start_date": "2023-02-10", "status": "active"},
+      {"drug_name": "Losartan", "start_date": "2020-04-01", "status": "active"},
+      {"drug_name": "Warfarin", "start_date": "2019-01-01", "end_date": "2023-02-09", "status": "discontinued"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-001",
+      "mail_order_enrolled": false,
+      "prefers_90_day": false
+    },
+    "location": {"lat": 34.0522, "lon": -118.2437, "zip_code": "90012"},
+    "fhir_patient_id": "patient-002"
+  },
+  {
+    "member_id": "MEM-003",
+    "name": "Maria Garcia",
+    "date_of_birth": "1988-11-03",
+    "plan_id": "PLAN-C",
+    "medications": ["Sertraline", "Montelukast", "Omeprazole"],
+    "medication_history": [
+      {"drug_name": "Sertraline", "start_date": "2022-03-20", "status": "active"},
+      {"drug_name": "Montelukast", "start_date": "2023-05-01", "status": "active"},
+      {"drug_name": "Omeprazole", "start_date": "2021-11-10", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-005",
+      "mail_order_enrolled": true,
+      "prefers_90_day": true
+    },
+    "location": {"lat": 41.8781, "lon": -87.6298, "zip_code": "60601"},
+    "fhir_patient_id": "patient-003"
+  },
+  {
+    "member_id": "MEM-004",
+    "name": "David Thompson",
+    "date_of_birth": "1955-06-30",
+    "plan_id": "PLAN-A",
+    "medications": ["Humira", "Metformin", "Losartan"],
+    "medication_history": [
+      {"drug_name": "Humira", "start_date": "2022-01-15", "status": "active"},
+      {"drug_name": "Metformin", "start_date": "2018-09-01", "status": "active"},
+      {"drug_name": "Losartan", "start_date": "2020-03-10", "status": "active"},
+      {"drug_name": "Enbrel", "start_date": "2019-06-01", "end_date": "2021-12-31", "status": "discontinued"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-013",
+      "mail_order_enrolled": false,
+      "prefers_90_day": false
+    },
+    "location": {"lat": 29.7604, "lon": -95.3698, "zip_code": "77001"},
+    "fhir_patient_id": "patient-004"
+  },
+  {
+    "member_id": "MEM-005",
+    "name": "Jennifer Williams",
+    "date_of_birth": "1990-01-18",
+    "plan_id": "PLAN-D",
+    "medications": ["Levothyroxine", "Escitalopram"],
+    "medication_history": [
+      {"drug_name": "Levothyroxine", "start_date": "2021-07-01", "status": "active"},
+      {"drug_name": "Escitalopram", "start_date": "2023-01-05", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-007",
+      "mail_order_enrolled": true,
+      "prefers_90_day": true
+    },
+    "location": {"lat": 33.4484, "lon": -112.074, "zip_code": "85001"},
+    "fhir_patient_id": "patient-005"
+  },
+
+  {
+    "member_id": "MEM-006",
+    "name": "James Wilson",
+    "date_of_birth": "1970-04-12",
+    "plan_id": "PLAN-B",
+    "medications": ["Jardiance", "Rosuvastatin", "Gabapentin"],
+    "medication_history": [
+      {"drug_name": "Jardiance", "start_date": "2023-06-01", "status": "active"},
+      {"drug_name": "Rosuvastatin", "start_date": "2023-03-15", "status": "active"},
+      {"drug_name": "Gabapentin", "start_date": "2022-10-01", "status": "active"},
+      {"drug_name": "Atorvastatin", "start_date": "2020-01-01", "end_date": "2023-03-14", "status": "discontinued"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-002",
+      "mail_order_enrolled": false,
+      "prefers_90_day": false
+    },
+    "location": {"lat": 39.9526, "lon": -75.1652, "zip_code": "19101"},
+    "fhir_patient_id": "patient-006"
+  },
+  {
+    "member_id": "MEM-007",
+    "name": "Emily Patel",
+    "date_of_birth": "1983-09-25",
+    "plan_id": "PLAN-C",
+    "medications": ["Dupixent", "Pantoprazole"],
+    "medication_history": [
+      {"drug_name": "Dupixent", "start_date": "2023-04-01", "status": "active"},
+      {"drug_name": "Pantoprazole", "start_date": "2022-08-15", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-013",
+      "mail_order_enrolled": true,
+      "prefers_90_day": false
+    },
+    "location": {"lat": 29.4241, "lon": -98.4936, "zip_code": "78201"},
+    "fhir_patient_id": "patient-007"
+  },
+  {
+    "member_id": "MEM-008",
+    "name": "Michael Brown",
+    "date_of_birth": "1968-12-05",
+    "plan_id": "PLAN-A",
+    "medications": ["Ozempic", "Metformin", "Lisinopril", "Simvastatin"],
+    "medication_history": [
+      {"drug_name": "Ozempic", "start_date": "2023-09-01", "status": "active"},
+      {"drug_name": "Metformin", "start_date": "2017-03-01", "status": "active"},
+      {"drug_name": "Lisinopril", "start_date": "2019-06-15", "status": "active"},
+      {"drug_name": "Simvastatin", "start_date": "2020-01-10", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-009",
+      "mail_order_enrolled": true,
+      "prefers_90_day": true
+    },
+    "location": {"lat": 32.7157, "lon": -117.1611, "zip_code": "92101"},
+    "fhir_patient_id": "patient-008"
+  },
+  {
+    "member_id": "MEM-009",
+    "name": "Lisa Nguyen",
+    "date_of_birth": "1995-07-08",
+    "plan_id": "PLAN-D",
+    "medications": ["Xarelto", "Meloxicam"],
+    "medication_history": [
+      {"drug_name": "Xarelto", "start_date": "2023-08-01", "status": "active"},
+      {"drug_name": "Meloxicam", "start_date": "2023-05-20", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-011",
+      "mail_order_enrolled": false,
+      "prefers_90_day": false
+    },
+    "location": {"lat": 32.7767, "lon": -96.797, "zip_code": "75201"},
+    "fhir_patient_id": "patient-009"
+  },
+  {
+    "member_id": "MEM-010",
+    "name": "William Martinez",
+    "date_of_birth": "1958-02-14",
+    "plan_id": "PLAN-B",
+    "medications": ["Entresto", "Eliquis", "Atorvastatin", "Metformin"],
+    "medication_history": [
+      {"drug_name": "Entresto", "start_date": "2023-01-20", "status": "active"},
+      {"drug_name": "Eliquis", "start_date": "2022-11-01", "status": "active"},
+      {"drug_name": "Atorvastatin", "start_date": "2019-05-01", "status": "active"},
+      {"drug_name": "Metformin", "start_date": "2016-08-15", "status": "active"}
+    ],
+    "pharmacy_preferences": {
+      "preferred_pharmacy_id": "PH-004",
+      "mail_order_enrolled": true,
+      "prefers_90_day": true
+    },
+    "location": {"lat": 37.3382, "lon": -121.8863, "zip_code": "95101"},
+    "fhir_patient_id": "patient-010"
+  }
+]

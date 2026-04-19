@@ -1,0 +1,5 @@
+agents:
+  PharmacyBenefitAgent:
+    entrypoint: backend.app:app
+    memory:
+      mode: NO_MEMORY

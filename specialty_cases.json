@@ -1,0 +1,88 @@
+{
+  "insurance_records": [
+    {
+      "member_id": "MEM-001",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst PPO", "plan_id": "PLAN-A", "benefit_type": "pharmacy", "group_number": "GRP-44521", "bin": "610014", "pcn": "HFPPO"},
+        {"rank": "secondary", "payer_name": "Medicare Part D", "benefit_type": "pharmacy", "group_number": "MED-D-001", "bin": "004336", "pcn": "MEDD"}
+      ]
+    },
+    {
+      "member_id": "MEM-002",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst HMO", "plan_id": "PLAN-B", "benefit_type": "pharmacy", "group_number": "GRP-78832", "bin": "610014", "pcn": "HFHMO"}
+      ]
+    },
+    {
+      "member_id": "MEM-004",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst PPO", "plan_id": "PLAN-A", "benefit_type": "medical", "group_number": "GRP-44521", "bin": "610014", "pcn": "HFPPO"},
+        {"rank": "secondary", "payer_name": "HealthFirst PPO", "plan_id": "PLAN-A", "benefit_type": "pharmacy", "group_number": "GRP-44521", "bin": "610014", "pcn": "HFPPO"}
+      ]
+    },
+    {
+      "member_id": "MEM-007",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst POS", "plan_id": "PLAN-C", "benefit_type": "medical", "group_number": "GRP-55123", "bin": "610014", "pcn": "HFPOS"},
+        {"rank": "secondary", "payer_name": "HealthFirst POS", "plan_id": "PLAN-C", "benefit_type": "pharmacy", "group_number": "GRP-55123", "bin": "610014", "pcn": "HFPOS"}
+      ]
+    },
+    {
+      "member_id": "MEM-008",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst PPO", "plan_id": "PLAN-A", "benefit_type": "pharmacy", "group_number": "GRP-44521", "bin": "610014", "pcn": "HFPPO"}
+      ]
+    },
+    {
+      "member_id": "MEM-009",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst HDHP", "plan_id": "PLAN-D", "benefit_type": "pharmacy", "group_number": "GRP-99001", "bin": "610014", "pcn": "HFHDP"}
+      ]
+    },
+    {
+      "member_id": "MEM-010",
+      "payers": [
+        {"rank": "primary", "payer_name": "HealthFirst HMO", "plan_id": "PLAN-B", "benefit_type": "pharmacy", "group_number": "GRP-78832", "bin": "610014", "pcn": "HFHMO"},
+        {"rank": "secondary", "payer_name": "Medicare Part B", "benefit_type": "medical", "group_number": "MED-B-010", "bin": "004336", "pcn": "MEDB"}
+      ]
+    }
+  ],
+  "benefit_pathway_rules": [
+    {"medication": "Humira", "default_pathway": "pharmacy", "medical_pathway_criteria": "Provider-administered injection in office setting", "notes": "Self-injection = pharmacy benefit; office injection = medical benefit"},
+    {"medication": "Enbrel", "default_pathway": "pharmacy", "medical_pathway_criteria": "Provider-administered injection in office setting", "notes": "Self-injection = pharmacy benefit"},
+    {"medication": "Stelara", "default_pathway": "medical", "medical_pathway_criteria": "IV infusion requires medical benefit", "notes": "Induction dose IV = medical; maintenance SC = pharmacy"},
+    {"medication": "Keytruda", "default_pathway": "medical", "medical_pathway_criteria": "IV infusion always under medical benefit", "notes": "Always medical benefit — administered in infusion center"},
+    {"medication": "Dupixent", "default_pathway": "pharmacy", "medical_pathway_criteria": "N/A — always self-administered", "notes": "Self-injection at home = pharmacy benefit"},
+    {"medication": "Ozempic", "default_pathway": "pharmacy", "medical_pathway_criteria": "N/A — always self-administered", "notes": "Self-injection = pharmacy benefit"},
+    {"medication": "Entresto", "default_pathway": "pharmacy", "medical_pathway_criteria": "N/A — oral medication", "notes": "Oral tablet = always pharmacy benefit"}
+  ],
+  "sops": [
+    {"sop_id": "SOP-001", "title": "Specialty Medication Benefit Determination", "category": "benefit_selection", "applicable_medications": ["Humira", "Enbrel", "Stelara", "Keytruda", "Dupixent"], "steps": ["1. Verify active insurance coverage", "2. Determine administration route (self-inject vs provider-administered)", "3. If self-inject → pharmacy benefit pathway", "4. If provider-administered → medical benefit pathway", "5. Verify payer hierarchy (primary/secondary)", "6. Check prior authorization requirements", "7. Route to appropriate specialty pharmacy"], "last_updated": "2025-11-15"},
+    {"sop_id": "SOP-002", "title": "Prior Authorization for Biologics", "category": "prior_auth", "applicable_medications": ["Humira", "Enbrel", "Stelara", "Keytruda", "Dupixent", "Hadlima", "Erelzi"], "steps": ["1. Confirm diagnosis matches FDA-approved indication", "2. Verify trial of conventional therapy (DMARDs, topicals, etc.)", "3. Obtain specialist letter of medical necessity", "4. Submit PA with supporting documentation", "5. Follow up within 5-7 business days", "6. If denied, initiate peer-to-peer review or appeal"], "last_updated": "2025-10-01"},
+    {"sop_id": "SOP-003", "title": "Biosimilar Switching Protocol", "category": "biosimilar", "applicable_medications": ["Hadlima", "Erelzi"], "steps": ["1. Identify reference biologic and available biosimilar", "2. Verify biosimilar is on formulary at preferred tier", "3. Confirm physician agreement for switch", "4. Obtain physician attestation form", "5. Submit PA for biosimilar", "6. Coordinate transition with specialty pharmacy", "7. Schedule patient education call"], "last_updated": "2025-09-20"},
+    {"sop_id": "SOP-004", "title": "Patient Assistance Program Enrollment", "category": "assistance", "applicable_medications": ["Humira", "Enbrel", "Dupixent", "Keytruda", "Stelara"], "steps": ["1. Verify patient income eligibility (typically <400% FPL)", "2. Check manufacturer copay card availability", "3. If commercially insured → manufacturer copay card", "4. If uninsured/underinsured → patient assistance foundation", "5. Complete enrollment application", "6. Submit income documentation if required", "7. Confirm enrollment and communicate to patient"], "last_updated": "2025-12-01"},
+    {"sop_id": "SOP-005", "title": "GLP-1 Receptor Agonist Authorization", "category": "prior_auth", "applicable_medications": ["Ozempic"], "steps": ["1. Confirm Type 2 Diabetes diagnosis", "2. Verify trial of metformin (or documented contraindication)", "3. Obtain HbA1c lab results within 90 days", "4. Document BMI if weight management indication", "5. Submit PA with clinical documentation", "6. Expected turnaround: 3-5 business days"], "last_updated": "2025-08-15"}
+  ],
+  "historical_cases": [
+    {"case_id": "CASE-2024-001", "medication": "Humira", "diagnosis": "Rheumatoid Arthritis", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 5, "notes": "Self-injection, PA approved first attempt with specialist letter"},
+    {"case_id": "CASE-2024-002", "medication": "Humira", "diagnosis": "Crohn's Disease", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 7, "notes": "Required peer-to-peer review, approved on second attempt"},
+    {"case_id": "CASE-2024-003", "medication": "Stelara", "diagnosis": "Plaque Psoriasis", "benefit_pathway_selected": "medical", "outcome": "approved", "days_to_approval": 10, "notes": "IV induction dose — medical benefit. Maintenance SC doses switched to pharmacy benefit"},
+    {"case_id": "CASE-2024-004", "medication": "Keytruda", "diagnosis": "Non-Small Cell Lung Cancer", "benefit_pathway_selected": "medical", "outcome": "approved", "days_to_approval": 3, "notes": "Oncology fast-track PA, medical benefit only"},
+    {"case_id": "CASE-2024-005", "medication": "Dupixent", "diagnosis": "Atopic Dermatitis", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 6, "notes": "Self-injection, required documentation of topical steroid failure"},
+    {"case_id": "CASE-2024-006", "medication": "Enbrel", "diagnosis": "Psoriatic Arthritis", "benefit_pathway_selected": "pharmacy", "outcome": "denied_then_approved", "days_to_approval": 14, "notes": "Initial denial — missing DMARD trial documentation. Approved after appeal with updated records"},
+    {"case_id": "CASE-2024-007", "medication": "Ozempic", "diagnosis": "Type 2 Diabetes", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 4, "notes": "PA approved with HbA1c >7.0 and metformin trial documented"},
+    {"case_id": "CASE-2024-008", "medication": "Hadlima", "diagnosis": "Rheumatoid Arthritis", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 5, "notes": "Biosimilar switch from Humira — physician attestation provided"},
+    {"case_id": "CASE-2024-009", "medication": "Humira", "diagnosis": "Ulcerative Colitis", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 8, "notes": "Required documentation of aminosalicylate and immunomodulator failure"},
+    {"case_id": "CASE-2024-010", "medication": "Entresto", "diagnosis": "Heart Failure", "benefit_pathway_selected": "pharmacy", "outcome": "approved", "days_to_approval": 3, "notes": "Oral medication, pharmacy benefit. PA approved with echo and NYHA class documentation"}
+  ],
+  "assistance_programs": [
+    {"program_id": "AP-001", "medication": "Humira", "program_name": "AbbVie Complete", "type": "manufacturer_copay_card", "max_annual_benefit": 16000, "eligibility": "Commercially insured patients", "copay_reduction": "As low as $5/month", "enrollment_url": "https://www.abbviecomplete.com"},
+    {"program_id": "AP-002", "medication": "Humira", "program_name": "AbbVie Patient Assistance Foundation", "type": "patient_assistance", "max_annual_benefit": 0, "eligibility": "Uninsured or underinsured, income <400% FPL", "copay_reduction": "Free medication", "enrollment_url": "https://www.abbvie.com/patients"},
+    {"program_id": "AP-003", "medication": "Enbrel", "program_name": "Amgen Assist 360", "type": "manufacturer_copay_card", "max_annual_benefit": 12000, "eligibility": "Commercially insured patients", "copay_reduction": "As low as $0/month", "enrollment_url": "https://www.enbrel.com/support"},
+    {"program_id": "AP-004", "medication": "Dupixent", "program_name": "Dupixent MyWay", "type": "manufacturer_copay_card", "max_annual_benefit": 13000, "eligibility": "Commercially insured patients", "copay_reduction": "As low as $0/month", "enrollment_url": "https://www.dupixent.com/support"},
+    {"program_id": "AP-005", "medication": "Keytruda", "program_name": "Merck Patient Assistance", "type": "patient_assistance", "max_annual_benefit": 0, "eligibility": "Uninsured, income <400% FPL", "copay_reduction": "Free medication", "enrollment_url": "https://www.merckhelps.com"},
+    {"program_id": "AP-006", "medication": "Stelara", "program_name": "Janssen CarePath", "type": "manufacturer_copay_card", "max_annual_benefit": 20000, "eligibility": "Commercially insured patients", "copay_reduction": "As low as $5/month", "enrollment_url": "https://www.janssenprescriptionassistance.com"},
+    {"program_id": "AP-007", "medication": "Ozempic", "program_name": "Novo Nordisk PAP", "type": "patient_assistance", "max_annual_benefit": 0, "eligibility": "Uninsured, income <300% FPL", "copay_reduction": "Free medication", "enrollment_url": "https://www.novocare.com"},
+    {"program_id": "AP-008", "medication": "Hadlima", "program_name": "Organon Assist", "type": "manufacturer_copay_card", "max_annual_benefit": 15000, "eligibility": "Commercially insured patients", "copay_reduction": "As low as $0/month", "enrollment_url": "https://www.organon.com/patients"}
+  ]
+}
